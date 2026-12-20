@@ -144,7 +144,7 @@ export default function Report() {
                       </span>
                       <CopyButton text={issue.fix_command} />
                     </div>
-                    <pre className="overflow-x-auto rounded-lg border border-zinc-800 bg-zinc-950 p-3 font-mono text-xs leading-relaxed text-emerald-300">
+                    <pre className="whitespace-pre-wrap break-words rounded-lg border border-zinc-800 bg-zinc-950 p-3 font-mono text-xs leading-relaxed text-emerald-300">
                       <code>{issue.fix_command}</code>
                     </pre>
                   </div>
