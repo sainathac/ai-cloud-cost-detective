@@ -11,6 +11,8 @@
 
 An AI-powered Azure cost-optimization tool: the FastAPI backend inventories a resource group via the **Azure CLI**, one budgeted **LLM call** reasons over the inventory like a cloud economist, and you receive a structured report — summary, issues ranked by severity, estimated savings, and runnable `az` fix commands — with **live WebSocket progress**, **JWT auth** (password, email-code, OTP verification, password reset), and **analysis history** stored in PostgreSQL.
 
+![Dashboard with resource-group selection and recent analyses](docs/assets/dashboard.png)
+
 ## Features
 
 - **Resource discovery** — `az group list` / `az resource list` via subprocess (no Azure SDK)
@@ -19,6 +21,8 @@ An AI-powered Azure cost-optimization tool: the FastAPI backend inventories a re
 - **Analysis history** — every run persisted; click any past analysis to reopen its full report
 - **Auth** — email/password, email-code sign-in (passwordless), signup OTP verification, password reset
 - **Fix commands** — every issue ships with a runnable `az` CLI command, one click to copy
+
+![Analysis report with severity-ranked issues and copyable fix commands](docs/assets/report.png)
 
 ## Architecture
 
